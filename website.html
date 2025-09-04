@@ -1,0 +1,249 @@
+ <!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RSS Swayamsevak List - અલગ વિસ્તાર વાર યાદી</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Noto Sans Gujarati', 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff9933, #fff, #128807);
+            color: #444;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+        .header {
+            background: linear-gradient(to right, #ff9933, #ffffff, #128807);
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            color: #ff0000;
+            text-decoration: none;
+            font-size: 50px;
+            
+        }
+        .header img {
+            max-width: 500px;
+            height: 150px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            margin: center;
+        }
+        .nav {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 15px 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+        }
+        .nav button {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .nav button:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        .section {
+            display: none;
+            padding: 30px;
+            max-width: 1000px;
+            margin: 20px auto;
+        }
+        .section.active {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .area-card {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            margin-bottom: 25px;
+            padding: 25px;
+            border-left: 5px solid #ff9933;
+        }
+        .person-card {
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            padding: 15px;
+            border-left: 3px solid #128807;
+            transition: all 0.3s ease;
+        }
+        .person-card:hover {
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+        h1, h2, h3 {
+            color: #ff0000;
+            font-weight: bold;
+        }
+        .detail-label {
+            font-weight: bold;
+            color: #555;
+        }
+        .detail-value {
+            color: #333;
+            margin-left: 5px;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #fff;
+            border-top: 2px solid #ff9933;
+            color: #666;
+            
+        }
+        @media (max-width: 768px) {
+            .nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .nav button {
+                width: 100%;
+                padding: 10px;
+            }
+            .section {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="images.jpg" alt="Rashtriya Swayamsevak Sangh saffron flag waving in the wind with central lotus flower emblem symbolizing Hindu culture honoring India" onerror="this.style.display='none';" />
+        <h1>RSS શાખા સ્વયંસેવક યાદી </h1>
+    </header>
+    
+    <nav class="nav">
+        <button onclick="showSection('home')">હોમ પૃષ્ઠ</button>
+        <button onclick="showSection('ahmedabad')">અમદાવાદ વિસ્તાર</button>
+        <button onclick="showSection('surat')">સુરત વિસ્તાર</button>
+        <button onclick="showSection('vadodara')">વડોદરા વિસ્તાર</button>
+        <button onclick="showSection('rajkot')">રાજકોટ વિસ્તાર</button>
+    </nav>
+    
+    <section id="home" class="section active">
+        <div class="area-card">
+            <h2>સ્વાગત ભાઈઓ અને બહેનો</h2>
+            <p>આ વેબસાઇટે RSS શાખા માટે સ્વયંસેવકોની યાદી પૂરી વિગતો સાથે બતાવેલ છે, જેમાં પૂરું નામ, સરનામું, શિક્ષણ કક્ષા, શાખામાં જવાબદારી અને સંસ્થા માટે યોગદાન નો ઉલ્લેખ છે. વિવિધ વિસ્તારો માટે મેનું બટનો દબાવો અને ભારતીય સંસ્કૃતિ માટે આપના સમર્પણનો સત્કાર કરો.</p>
+        </div>
+    </section>
+    
+    <section id="ahmedabad" class="section">
+        <div class="area-card">
+            <h2>અમદાવાદ વિસ્તાર</h2>
+            <div class="person-card">
+                <h3>શ્રી રામેશભાઇ પટેલ</h3>
+                <p><span class="detail-label">પૂરું સરનામું:</span> <span class="detail-value">અમદાવાદ શહેર, વત્તા કોલોની, બ્લોક 5, ઘર નંબર 12</span></p>
+                <p><span class="detail-label">શિક્ષણ કક્ષા:</span> <span class="detail-value">કોમર્સમાં બીકોમ પાસ</span></p>
+                <p><span class="detail-label">શાખામાં જવાબદારી:</span> <span class="detail-value">શાખા પ્રભારી (નવા સ્વયંસેવકોની કાળજી લેવી અને ધોરણે મેળવવું)</span></p>
+                <p><span class="detail-label">વહીવટી યોગદાન:</span> <span class="detail-value">માસિક યોજનાઓ બનાવવી અને સામુદાયિક બન્ધન મજબૂત કરવું</span></p>
+            </div>
+            <div class="person-card">
+                <h3>શ્રી રાજેન્દ્રભાઇ દેસાઈ</h3>
+                <p><span class="detail-label">પૂરું સરનામું:</span> <span class="detail-value">અમદાવાદ નગર, ભુપલપુરા, રાસ્તા 8, ફ્લેટ 204</span></p>
+                <p><span class="detail-label">શિક્ષણ કક્ષા:</span> <span class="detail-value">વિજ્ઞાનોમાં एमએસસી પાસ</span></p>
+                <p><span class="detail-label">શાખામાં જવાબદારી:</span> <span class="detail-value">સ્વયંસેવક (શારીરિક સગવડોનું સંચાલન કરવું)</span></p>
+                <p><span class="detail-label">વહીવટી યોગદાન:</span> <span class="detail-value">નવોદિત લોકોને સમજાવવું અને પ્રાર્થના લેવી</span></p>
+            </div>
+            <!-- અન્ય સ્વયંસેવકો માટે સમાન રીતે -->
+        </div>
+    </section>
+    
+    <!-- સુરત, વડોદરા, રાજકોટ માટે સમાન સ્ટ્રક્ચર, દરેક જગ્યાએ વિવિધ લોકોની વિગતો બદલીને બતાવો -->
+    <section id="surat" class="section">
+        <div class="area-card">
+            <h2>સુરત વિસ્તાર</h2>
+            <div class="person-card">
+                <h3>શ્રી વિક્રમભાઇ શેક્ષી</h3>
+                <p><span class="detail-label">પૂરું સરનામું:</span> <span class="detail-value">સુરત નગર, અદાજન પટ્ટા, ઘર 25, એપાર્ટમેન્ટ 101</span></p>
+                <p><span class="detail-label">શિક્ષણ કક્ષા:</span> <span class="detail-value">આર્ટ્સમાં બીએ પાસ</span></p>
+                <p><span class="detail-label">શાખામાં જવાબદારી:</span> <span class="detail-value">શાખા પ્રભારી (યુવકોને પ્રેરિત કરવું)</span></p>
+                <p><span class="detail-label">વહીવટી યોગદાન:</span> <span class="detail-value">કાર્યક્રમ આયોજન અને નોંધ રાખવી</span></p>
+            </div>
+            <div class="person-card">
+                <h3>શ્રી અમરભાઇ ભલ્લા</h3>
+                <p><span class="detail-label">પૂરું સરનામું:</span> <span class="detail-value">સુરત મહાનગર, ગાર્ડન વ્યુ, ફ્લેટ 5B</span></p>
+                <p><span class="detail-label">શિક્ષણ કક્ષા:</span> <span class="detail-value">ઇઞ્જિનિયરિંગમાં બીટેક પાસ</span></p>
+                <p><span class="detail-label">શાખામાં જવાબદારી:</span> <span class="detail-value">સ્વયંસેવક (સાહસિક પ્રવૃત્તિઓ યોજવું)</span></p>
+                <p><span class="detail-label">વહીવટી યોગદાન:</span> <span class="detail-value">સમાજ સેવા અને સંસ્કૃતિ સંરક્ષણ</span></p>
+            </div>
+            <!-- અધિક લોકો માટે વિસ્તૃત કરો -->
+        </div>
+    </section>
+    
+    <section id="vadodara" class="section">
+        <div class="area-card">
+            <h2>વડોદરા વિસ્તાર</h2>
+            <div class="person-card">
+                <h3>શ્રી મહેશભાઇ ચાવડા</h3>
+                <p><span class="detail-label">પૂરું સરનામું:</span> <span class="detail-value">વડોદરા શહેર, રટકી વિસ્તાર, એપાર્ટમેન્ટ 7C</span></p>
+                <p><span class="detail-label">શિક્ષણ કક્ષા:</span> <span class="detail-value">વ્યવસાયમાં એમબીએ પાસ</span></p>
+                <p><span class="detail-label">શાખામાં જવાબદારી:</span> <span class="detail-value">શાખા પ્રભારી (વહીવટ મનાલો કરવું)</span></p>
+                <p><span class="detail-label">વહીવટી યોગદાન:</span> <span class="detail-value">આર્થિક બાબતો અને પ્રાદેશિક ધોરણે યોજના બનાવવી</span></p>
+            </div>
+            <div class="person-card">
+                <h3>શ્રી રામચરણભાઇ શર્મા</h3>
+                <p><span class="detail-label">પૂરું સરનામું:</span> <span class="detail-value">વડોદરા મહાનગર, વલ્લભ વિદ્યાનગર, ઘર 18</span></p>
+                <p><span class="detail-label">શિક્ષણ કક્ષા:</span> <span class="detail-value">વિજ્ઞાનમાં બીએસસી પાસ</span></p>
+                <p><span class="detail-label">શાખામાં જવાબદારી:</span> <span class="detail-value">સ્વયંસેવક (પ્રેતિના અને ભારતીય મૂલ્યો શીખવવું)</span></p>
+                <p><span class="detail-label">વહીવટી યોગદાન:</span> <span class="detail-value">સામાજિક મામલાઓમાં ભાગ લેવું અને સહયોગ કરવું</span></p>
+            </div>
+            <!-- વધુ લોકો ની વિગતો ઉમેરો -->
+        </div>
+    </section>
+    
+    <section id="rajkot" class="section">
+        <div class="area-card">
+            <h2>રાજકોટ વિસ્તાર</h2>
+            <div class="person-card">
+                <h3>શ્રી અશોકભાઇ રાવલ</h3>
+                <p><span class="detail-label">પૂરું સરનામું:</span> <span class="detail-value">રાજકોટ શહેર, સરદાર બાગ, રાસ્તા 4, ઘર 55</span></p>
+                <p><span class="detail-label">શિક્ષણ કક્ષા:</span> <span class="detail-value">હિન્દી અને સમાજશાસ્ત્રમાં એમએ પાસ</span></p>
+                <p><span class="detail-label">શાખામાં જવાબદારી:</span> <span class="detail-value">શાખા પ્રભારી (તાલીમ અને મેન્ટોરિંગ પ્રદાન કરવું)</span></p>
+                <p><span class="detail-label">વહીવટી યોગદાન:</span> <span class="detail-value">સંસ્થાના ઉદ્દેશોને પહોંચાડવું અને નવી પહેલો શરૂ કરવી</span></p>
+            </div>
+            <div class="person-card">
+                <h3>શ્રી ધીરજભાઇ ગુજરાતી</h3>
+                <p><span class="detail-label">પૂરું સરનામું:</span> <span class="detail-value">રાજકોટ મહાનગર, રંગીલી પ્રોપર્ટી, ફ્લેટ 302</span></p>
+                <p><span class="detail-label">શિક્ષણ કક્ષા:</span> <span class="detail-value">વ્યવસાયમાં બીબીએ પાસ</span></p>
+                <p><span class="detail-label">શાખામાં જવાબદારી:</span> <span class="detail-value">સ્વયંસેવક (સાહિત્ય અને સંગીત પ્રવૃત્તિઓને આગળ લેવું)</span></p>
+                <p><span class="detail-label">વહીવટી યોગદાન:</span> <span class="detail-value">સંચાલન અને સહયોગી કાર્યો માટે જવાબદાર રહેવું</span></p>
+            </div>
+            <!-- અન્ય લોકો માટે વધુ વિગતો -->
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>ભારત માટે સમર્પિત - RSS શાખા તરફી છુટ્ટાદાયીતા. જય હિંદ!</p>
+    </footer>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(sec => sec.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
+</content>
+</create_file>
